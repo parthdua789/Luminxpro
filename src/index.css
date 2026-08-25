@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Syne', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    
+    --bg-primary: #07080c;
+    --bg-secondary: #0e1118;
+    --bg-card: #121622;
+    --bg-card-hover: #181d2c;
+    
+    --accent-blue: #00d2ff;
+    --accent-blue-glow: rgba(0, 210, 255, 0.35);
+    --accent-amber: #ffaa00;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-primary);
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+  
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom glow and beam effects */
+.glow-blue {
+  box-shadow: 0 0 25px -5px rgba(0, 210, 255, 0.45), 0 0 10px -2px rgba(0, 210, 255, 0.3);
+}
+
+.glow-blue-sm {
+  box-shadow: 0 0 15px -3px rgba(0, 210, 255, 0.35);
+}
+
+.glow-blue-lg {
+  box-shadow: 0 0 50px -10px rgba(0, 210, 255, 0.5), 0 0 20px -2px rgba(0, 210, 255, 0.3);
+}
+
+.text-glow-blue {
+  text-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+}
+
+.border-glow-blue {
+  border-color: rgba(0, 210, 255, 0.4);
+  box-shadow: 0 0 15px -3px rgba(0, 210, 255, 0.25);
+}
+
+/* Grid background pattern */
+.bg-tech-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.bg-radial-vignette {
+  background: radial-gradient(circle at 50% 30%, rgba(0, 210, 255, 0.08) 0%, rgba(7, 8, 12, 0.95) 75%, #07080c 100%);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07080c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232938;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d2ff;
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 4s ease-in-out infinite;
+}
+
+@keyframes laser-sweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-laser {
+  animation: laser-sweep 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}

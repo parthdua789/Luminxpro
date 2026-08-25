@@ -1,0 +1,6 @@
+{
+  "name": "LuminxPro",
+  "description": "Premium motorcycle lighting and accessories e-commerce web application engineered for riders who refuse to blend in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
